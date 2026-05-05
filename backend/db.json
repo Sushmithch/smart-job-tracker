@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "FE",
+      "company": "CGI",
+      "status": "Rejected",
+      "newStatus": "Rejected"
+    },
+    {
+      "title": "devops",
+      "company": "TCS",
+      "status": "Offer",
+      "id": "vq2ir5XMgNY",
+      "newStatus": "Offer"
+    },
+    {
+      "title": "FE",
+      "company": "CGI",
+      "status": "Applied",
+      "id": "AXS0MT9x2kM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
